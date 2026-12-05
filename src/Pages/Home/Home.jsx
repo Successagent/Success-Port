@@ -35,7 +35,7 @@ const Home = ({ toggleVisible }) => {
               </Motion>
               <Motion>
                 <p>
-                  An enthusiastic and meticulous Frontend Developer with over 3
+                  An enthusiastic and meticulous Frontend Developer with over 5
                   years of experience building responsive and intuitive web
                   interfaces. Highly skilled in modern web technologies such as
                   HTML, CSS, JavaScript, and frameworks like React and Nextjs.
